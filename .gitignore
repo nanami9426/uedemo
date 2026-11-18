@@ -1,0 +1,10 @@
+/.vs/
+/.vscode/
+/Binaries/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/Plugins/*/Binaries/
+/Plugins/*/Intermediate/
+/*.sln
+/*.slnx
