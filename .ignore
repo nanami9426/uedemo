@@ -1,0 +1,10 @@
+/.vs
+/.vscode
+/Content
+/DerivedDataCache
+/Intermediate
+/Saved
+/Plugins/VRM4U/Content
+/Plugins/VRM4U/Intermediate
+/Plugins/VRM4U/Shaders
+/Plugins/VRM4U/ThirdParty
