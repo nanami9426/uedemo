@@ -44,8 +44,17 @@ public:
 	void OnDialogueOptionSelected(FName ActionId, APawn* Interactor);
 
 protected:
+	virtual void BeginPlay() override;
+	virtual void Tick(float DeltaSeconds) override;
 	virtual void EndPlay(const EEndPlayReason::Type EndPlayReason) override;
 
 private:
+	void BeginDialogueTurn();
 	TWeakObjectPtr<UNPCDialogueWidget> ActiveDialogue;
+	double TargetYaw = 0.0;
+	int32 StepPairs = 1;
+	double TurnStartYaw = 0.0;
+	double TurnYawDelta = 0.0;
+	float TurnDuration = 0.f;
+	float TurnElapsed = 0.f;
 };
